@@ -1,0 +1,4 @@
+# Copy to terraform.tfvars (which is git-ignored) and fill in your own values.
+bucket_name    = "your-unique-bucket-name"
+domain_name    = "example.com"
+hosted_zone_id = "ZXXXXXXXXXXXXXXXXXXXX"

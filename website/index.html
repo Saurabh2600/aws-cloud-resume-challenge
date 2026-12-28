@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Resume Challenge (Demo)</title>
+  <style>
+    :root { --bg:#0b1020; --card:#131a2e; --accent:#2dd4bf; --text:#e5e7eb; --muted:#9ca3af; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Segoe UI",system-ui,sans-serif; background:var(--bg); color:var(--text); }
+    .wrap { max-width:860px; margin:0 auto; padding:24px 16px 48px; }
+    nav { display:flex; align-items:center; justify-content:space-between; padding:16px 20px; border-radius:16px;
+          background:linear-gradient(90deg,#2a2460,#14323a); }
+    nav .brand { color:var(--accent); font-weight:700; font-size:1.2rem; }
+    nav a { color:var(--text); text-decoration:none; margin:0 10px; font-weight:600; }
+    .counter-number { font-weight:700; }
+    h1,h2 { color:var(--accent); }
+    section { background:var(--card); border-radius:12px; padding:20px; margin-top:18px; }
+    .chips span { display:inline-block; background:#1f2740; border-radius:999px; padding:4px 12px; margin:4px 4px 0 0;
+                  font-size:.85rem; color:var(--muted); }
+    li { margin:6px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <span class="brand">CRC</span>
+      <span>
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      </span>
+      <span class="counter-number">Views: ...</span>
+    </nav>
+
+    <h1 id="role">Cloud Engineer</h1>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello! I'm <strong>YOUR NAME</strong>, an aspiring <em>AWS Cloud/DevOps Engineer</em>. This is my Cloud Resume
+         Challenge demo, hosted on S3 with a visitor counter powered by AWS.</p>
+      <div class="chips"><span>AWS</span><span>S3</span><span>CloudFront</span><span>Lambda</span><span>DynamoDB</span><span>DevOps</span></div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li><strong>Cloud Resume Challenge</strong>: static website on S3, visitor counter via Lambda + DynamoDB.</li>
+        <li><strong>Serverless Photo Processor</strong>: resize images on S3 with Lambda, serve via CloudFront.</li>
+        <li><strong>CI/CD Pipeline</strong>: automated deployments using GitHub Actions.</li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>AWS IAM</span><span>Terraform</span><span>Python</span></div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Add your LinkedIn and GitHub links here.</p>
+    </section>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>

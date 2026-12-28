@@ -1,0 +1,20 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+terraform/function.zip
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Credentials and local files
+.env
+*.pem
+*_accessKeys.csv
+credentials
+.DS_Store
